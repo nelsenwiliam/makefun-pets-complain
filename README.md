@@ -1,8 +1,8 @@
 # Pets Complain: One Line, One Laugh
 
-[![make.fun](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
-[![Rank](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/nelsenwiliam/makefun-pets-complain/rank.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
-[![Reward](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/nelsenwiliam/makefun-pets-complain/reward.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
+[![make.fun](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
+[![Rank](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/nelsenwiliam/makefun-pets-complain/rank.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
+[![Reward](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/nelsenwiliam/makefun-pets-complain/reward.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
 
 Entry for the [Pets Complain: One Line, One Laugh](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1) bounty on [make.fun](https://make.fun).
 
